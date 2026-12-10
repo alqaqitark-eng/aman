@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أمان | Aman: know what you sign</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">أ</span><div><h1 id="t-title">أمان: اعرف ما توقّع عليه</h1><p id="t-sub">يشرح معاملة Solana بالعربية والإنجليزية قبل أن توقّع</p></div></div>
+  <div class="controls">
+    <label><span id="t-net">الشبكة</span>
+      <select id="net"><option value="mainnet">Mainnet</option><option value="devnet">Devnet</option></select></label>
+    <div class="seg" role="group" aria-label="language"><button id="l-ar" data-lang="ar">العربية</button><button id="l-en" data-lang="en">English</button></div>
+  </div>
+</header>
+<main>
+  <section class="card" id="input-card">
+    <label for="tx" id="t-label">الصق توقيع معاملة (للمعاملات المؤكدة) أو معاملة غير موقّعة بصيغة base64 (قبل التوقيع)</label>
+    <textarea id="tx" rows="3" spellcheck="false" dir="ltr" placeholder="5zhK…  |  AQAAAAAA…"></textarea>
+    <div class="row"><button id="go" class="primary">اشرح</button><span id="status" aria-live="polite"></span></div>
+    <div class="examples"><span id="t-ex">أمثلة:</span><span id="chips"></span></div>
+  </section>
+  <section id="result" hidden>
+    <div id="verdict" class="verdict"></div>
+    <div class="card"><h2 id="h-what"></h2><ol id="lines"></ol></div>
+    <div class="card" id="effects-card"><h2 id="h-effects"></h2><ul id="effects" class="effects"></ul><p id="fee" class="muted"></p></div>
+    <div class="card" id="findings-card"><h2 id="h-findings"></h2><ul id="findings" class="findings"></ul></div>
+  </section>
+</main>
+<footer><p id="t-priv"></p><p class="muted" id="t-limits"></p></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

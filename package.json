@@ -1,0 +1,18 @@
+{
+  "name": "aman-solana",
+  "version": "0.1.0",
+  "description": "Aman (أمان): explains a Solana transaction in Arabic and English before you sign it. Local-first, no keys, no server.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "aman": "bin/aman.mjs" },
+  "exports": { ".": "./src/index.js" },
+  "scripts": {
+    "test": "node --test test/aman.test.mjs",
+    "demo": "node scripts/serve.mjs 8080",
+    "examples": "node scripts/build-examples.mjs",
+    "check:programs": "node scripts/check-programs.mjs",
+    "fixtures": "node scripts/fetch-fixtures.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["solana", "arabic", "transaction", "wallet-safety", "clear-signing"]
+}
